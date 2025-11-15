@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Data (large files)
+data/uploads/*
+data/vectors/*
+data/processed/*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
